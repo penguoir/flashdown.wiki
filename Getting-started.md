@@ -1,5 +1,4 @@
-Installing
-----------
+First, run
 
     $ sudo gem install flashdown
 
